@@ -1,22 +1,22 @@
-# Shuttle
+# Powertools
 
-[![Join the chat at https://gitter.im/fitztrev/shuttle](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/fitztrev/shuttle?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+[![Join the chat at https://gitter.im/fitztrev/Powertools](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/fitztrev/Powertools?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 A simple SSH shortcut menu for macOS
 
-[http://fitztrev.github.io/shuttle/](http://fitztrev.github.io/shuttle/)
+[http://fitztrev.github.io/Powertools/](http://fitztrev.github.io/Powertools/)
 
-![How Shuttle works](https://raw.github.com/fitztrev/shuttle/gh-pages/img/how-shuttle-works.gif)
+![How Powertools works](https://raw.github.com/fitztrev/Powertools/gh-pages/img/how-Powertools-works.gif)
 
-**Sidenote**: *Many people ask, so here's how I have [my terminal setup](https://github.com/fitztrev/shuttle/wiki/My-Terminal-Prompt).*
+**Sidenote**: *Many people ask, so here's how I have [my terminal setup](https://github.com/fitztrev/Powertools/wiki/My-Terminal-Prompt).*
 
 ## Installation
 
-1. Download [Shuttle](http://fitztrev.github.io/shuttle/)
+1. Download [Powertools](http://fitztrev.github.io/Powertools/)
 2. Copy to Applications
 
 ## Help
-See the [Wiki](https://github.com/fitztrev/shuttle/wiki) pages. 
+See the [Wiki](https://github.com/fitztrev/Powertools/wiki) pages. 
 
 ## Roadmap
 
@@ -31,7 +31,7 @@ See the [Wiki](https://github.com/fitztrev/shuttle/wiki) pages.
 
 ## Contributors
 
-This project was created by [Trevor Fitzgerald](https://github.com/fitztrev). I owe many thanks to the following people who have helped make Shuttle even better.
+This project was created by [Trevor Fitzgerald](https://github.com/fitztrev). I owe many thanks to the following people who have helped make Powertools even better.
 
 (In alphabetical order)
 
@@ -61,6 +61,6 @@ This project was created by [Trevor Fitzgerald](https://github.com/fitztrev). I 
 
 ## Credits
 
-Shuttle was inspired by [SSHMenu](http://sshmenu.sourceforge.net/), the GNOME applet for Linux.
+Powertools was inspired by [SSHMenu](http://sshmenu.sourceforge.net/), the GNOME applet for Linux.
 
 I also looked to projects such as [MLBMenu](https://github.com/markolson/MLB-Menu) and [QuickSmileText](https://github.com/scturtle/QuickSmileText) for direction on building a Cocoa app for the status bar.
